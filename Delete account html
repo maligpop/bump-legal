@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delete Account — Bump</title>
+<style>
+body{margin:0;padding:24px 16px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#f8fafc;color:#0f172a;line-height:1.6}
+main{max-width:720px;margin:0 auto;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:28px 22px}
+h1{margin-top:0;color:#b91c1c}h2{margin-top:22px;font-size:1.15rem}p,li{color:#475569}a{color:#0f766e}
+</style>
+</head>
+<body><main>
+<h1>Delete Your Bump Account &amp; Data</h1>
+<p>How to permanently delete your <strong>Bump</strong> (<code>com.aistudio.bumpapp.qrxvkt</code>) account and associated data:</p>
+<h2>Option 1: Delete Inside the App</h2>
+<ol>
+<li>Open Bump and sign in with Google.</li>
+<li>Tap the <strong>shield icon</strong> (top left) to open <strong>Safety &amp; Privacy</strong>.</li>
+<li>Scroll to <strong>Account &amp; Data</strong> and tap <strong>Delete Account</strong> &rarr; <strong>Delete Forever</strong>.</li>
+</ol>
+<p><em>If prompted for a recent sign-in, sign out, sign back in with Google, and tap Delete Account again.</em></p>
+<h2>Option 2: Request Deletion by Email</h2>
+<p>Email <a href="mailto:maligpop@gmail.com?subject=Bump%20Account%20Deletion%20Request">maligpop@gmail.com</a> from your Google sign-in email with subject <strong>Bump Account Deletion Request</strong>. Your account and profile data will be removed within 7 days.</p>
+<h2>What Gets Deleted</h2>
+<p>Your Firebase Auth record, private profile, Bump Pass/Code, avatar and gallery photos, route statuses, saved bump encounters, bumped markers, and blocked user list.</p>
+<p>Confidential moderation reports may be retained write-only for community safety.</p>
+<p><a href="privacy-policy.html">&larr; Back to Privacy Policy</a></p>
+</main></body>
+</html>
