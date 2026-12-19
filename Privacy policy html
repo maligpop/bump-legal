@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Bump</title>
+<style>
+body{margin:0;padding:24px 16px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#f8fafc;color:#0f172a;line-height:1.6}
+main{max-width:740px;margin:0 auto;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:28px 22px}
+h1{margin-top:0;color:#0f766e}h2{margin-top:24px;font-size:1.15rem}p,li{color:#475569}a{color:#0f766e}
+</style>
+</head>
+<body><main>
+<h1>Privacy Policy for Bump</h1>
+<p><strong>App:</strong> Bump (<code>com.aistudio.bumpapp.qrxvkt</code>)<br><strong>Last Updated:</strong> December 19, 2026<br><strong>Contact:</strong> <a href="mailto:maligpop@gmail.com">maligpop@gmail.com</a></p>
+<p>Bump helps everyday commuters recognize familiar faces and connect when paths cross using Bluetooth Low Energy (BLE) proximity radar, shareable Bump Codes, and route statuses.</p>
+<h2>1. Information We Collect</h2>
+<ul>
+<li><strong>Google Sign-In Account Info:</strong> Firebase Authentication provides your Google user ID, email address, and initial display name. Your email address is never shown to other users.</li>
+<li><strong>Profile &amp; Bump Pass:</strong> Your display name, tagline, current route/place label, vibe badges, visual cue, and Bump Code.</li>
+<li><strong>Optional Photos:</strong> Profile avatars and up to 6 gallery photos chosen via the zero-permission Android Photo Picker.</li>
+<li><strong>App Content &amp; Messages:</strong> Past bumps, real-time chat messages, public route statuses, blocked user IDs, and confidential safety reports.</li>
+<li><strong>Bluetooth Proximity Data:</strong> Optional BLE scanning/broadcasting when you tap Start Radar (uses <code>neverForLocation</code> on Android 12+). Bump does not track or store GPS location.</li>
+</ul>
+<h2>2. How We Use Information</h2>
+<p>To authenticate your account, display your public Bump Pass and optional gallery photos to signed-in users, power Bluetooth radar discovery, route statuses, and chat, and maintain safety controls (Invisible Mode, blocking, reporting, auto-expire).</p>
+<h2>3. Data Storage &amp; Sharing</h2>
+<p>Data is stored in Google Firebase (Authentication and Cloud Firestore) and encrypted in transit over HTTPS/TLS. We do not sell personal data or show third-party ads.</p>
+<h2>4. Account Deletion</h2>
+<p>You can delete your account anytime inside the app (<strong>Safety &amp; Privacy → Account &amp; Data → Delete Account</strong>) or via our <a href="delete-account.html">Account Deletion page</a> / emailing <a href="mailto:maligpop@gmail.com">maligpop@gmail.com</a>.</p>
+<h2>5. Children's Privacy</h2>
+<p>Bump is intended for users aged 18 and older and does not knowingly collect data from children under 13.</p>
+</main></body>
+</html>
